@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151030"/><stop offset="1" stop-color="#3b1f7a"/></linearGradient></defs>
+  <rect width="720" height="460" fill="url(#g)"/>
+  <g fill="none" stroke="#915EFF" stroke-width="3" opacity=".55">
+    <line x1="360" y1="250" x2="200" y2="330"/><line x1="360" y1="250" x2="520" y2="330"/>
+    <line x1="200" y1="330" x2="120" y2="400"/><line x1="200" y1="330" x2="270" y2="410"/>
+    <line x1="520" y1="330" x2="450" y2="410"/><line x1="520" y1="330" x2="600" y2="400"/>
+  </g>
+  <circle cx="360" cy="250" r="16" fill="#915EFF"/>
+  <circle cx="200" cy="330" r="12" fill="#22c55e"/><circle cx="520" cy="330" r="12" fill="#eab308"/>
+  <circle cx="120" cy="400" r="9" fill="#22c55e"/><circle cx="270" cy="410" r="9" fill="#ef4444"/>
+  <circle cx="450" cy="410" r="9" fill="#22c55e"/><circle cx="600" cy="400" r="9" fill="#eab308"/>
+  <text x="360" y="140" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="84" font-weight="700" fill="#fff">JAS.AI</text>
+  <text x="360" y="190" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#c9c3e6">Voice-first copilot for community health workers</text>
+</svg>

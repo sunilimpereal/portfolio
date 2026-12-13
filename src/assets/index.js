@@ -36,6 +36,8 @@ import zoopos from "./zoopos.png";
 import molex from "./molex.png";
 import key4tours from "./key4tours.png";
 import imageminds from "./imageminds.jpg";
+import jasai from "./jasai.svg";
+import tatamd from "./company/tatamd.svg";
 
 import logoname from "./logo-name.png";
 
@@ -75,7 +77,9 @@ export {
   freelance,
   molex,
   key4tours,
-  imageminds
+  imageminds,
+  jasai,
+  tatamd,
 
 
 };

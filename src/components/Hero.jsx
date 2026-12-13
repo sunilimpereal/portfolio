@@ -22,8 +22,8 @@ const Hero = () => {
               Hi, I'm <span className='text-[#915EFF]'>Sunil</span>
             </h1>
             <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-              I develop mobile,web <br className='sm:block hidden' />
-              interfaces and applications
+              I build agentic AI and <br className='sm:block hidden' />
+              ship it into real workflows
             </p>
           </div>
 

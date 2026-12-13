@@ -30,6 +30,8 @@ import {
   molex,
   key4tours,
   imageminds,
+  jasai,
+  tatamd,
 } from "../assets";
 
 export const navLinks = [
@@ -49,26 +51,25 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Android & IOS Developer",
-    description: "(flutter,native)",
-    icon: web,
+    title: "Agentic AI & MCP",
+    description: "Multi-agent systems, tool use, context engineering",
+    icon: backend,
   },
   {
-    title: " Flutter Developer",
-    description: "(state management,\n Animations,UI/UX)",
+    title: "Local & Hosted LLMs",
+    description: "Ollama, fine-tuning, GPU inference; OpenAI, Gemini, Sarvam AI",
+    icon: creator,
+  },
+  {
+    title: "Real-time Voice AI",
+    description: "Streaming STT → LLM → TTS over WebSockets",
     icon: mobile,
   },
   {
-    title: "Backend Developer",
-    description: "( Django, Firebase)",
-    icon: backend,
+    title: "Full-stack Delivery",
+    description: "Python/Django, React, Flutter, Docker, AWS",
+    icon: web,
   },
-  {
-    title: "Dev Ops",
-    description: "( Docker, AWS)",
-    icon: backend,
-  },
-
 ];
 
 const technologies = [
@@ -128,6 +129,20 @@ const technologies = [
 
 const experiences = [
   {
+    title: "Technical Lead – AI",
+    company_name: "Tata MD",
+    icon: tatamd,
+    iconBg: "#E6DEDD",
+    date: "May 2024 - Present",
+    points: [
+      "Leading a 15-member team building agentic AI products for healthcare.",
+      "Designed agent architecture with MCP tool integration and context engineering for production LLM workflows.",
+      "Built and fine-tuned local LLMs (Ollama) and optimized GPU inference for latency and cost; integrated OpenAI, Google Gemini and Sarvam AI models alongside them.",
+      "Built real-time voice AI: streaming STT → LLM → TTS over WebSockets for live conversations.",
+      "Own architecture, code review and production releases across Python backend, React web and Flutter mobile.",
+    ],
+  },
+  {
     title: "Mobile FrontEnd Developer",
     company_name: "WondersMind",
     icon: wondersmind,
@@ -167,40 +182,29 @@ const experiences = [
 
 ];
 
-const testimonials = [
-  {
-    testimonial:
-      "I thought it was impossible to make a app as beautiful as our product, but Sunil proved me wrong.",
-    name: "Nisha",
-    designation: "Developer",
-    company: "Crafty talk",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
-  },
-  {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
-  },
-  {
-    testimonial:
-      "Worked efficienty with our backend team and Deliverd a beautiful a mobile app for our CRM",
-    name: "Kevin",
-    designation: "Team lead",
-    company: "ZST Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
-  },
-];
+const testimonials = [];
 
 const projects = [
+  {
+    name: "JAS.AI",
+    description:
+      "Voice-first copilot for community health workers (ASHAs). It listens to a home visit, suggests the next question, triages Green / Yellow / Red, and rolls every visit up into village- and district-level knowledge graphs.",
+    tags: [
+      { name: "LLM", color: "blue-text-gradient" },
+      { name: "Speech AI", color: "green-text-gradient" },
+      { name: "Knowledge Graphs", color: "pink-text-gradient" },
+      { name: "Python", color: "yellow-text-gradient" },
+      { name: "Flutter", color: "blue-text-gradient" },
+    ],
+    image: jasai,
+    source_code_link: "https://github.com/sunilimpereal/jas-ai",
+  },
 
 
   {
     name: "Molex",
     description:
-      "Designed and Built Android app for Molex Inc.The app connects with the thier ERP for tracking and monitoring manufacturing.",
+      "Designed and built an Android app for Molex Inc. that connects with their ERP for tracking and monitoring manufacturing on the shop floor.",
     tags: [
       {
         name: "Flutter",
@@ -223,7 +227,7 @@ const projects = [
   {
     name: "Zoo Ticket POS System",
     description:
-      "Built front end for Mysoore Zoo ticket counter POS system to issue tickets and validate them with a scanner.macking the process seamless,also inclued a reporting system to get daily repots for the day in excel sheet",
+      "Built the front end for the Mysore Zoo ticket-counter POS system: issuing tickets, validating them with a scanner, and daily Excel reports.",
     tags: [
       {
         name: "Flutter",
@@ -253,7 +257,7 @@ const projects = [
   {
     name: "E-Commerce App",
     description:
-      "Built frontend for Scale Model Cart Outlet to issue have an online presence and sell their models through the app.",
+      "Built the frontend for Scale Model Cart Outlet so they could sell their models online through the app.",
     tags: [
       {
         name: "Flutter",
@@ -283,7 +287,7 @@ const projects = [
   {
     name: "Imageminds Online Course App",
     description:
-      "Built a full stack Android app for students to view tutoials provided bby imageminds.",
+      "Built a full-stack Android app for students to view tutorials provided by Imageminds.",
     tags: [
       {
         name: "Flutter",
@@ -309,13 +313,13 @@ const projects = [
 
     ],
     image: imageminds,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/sunilimpereal/imageminds_backend",
   },
 
   {
     name: "Tour Company Site - Key4tours",
     description:
-      "Built a full stack Android app for students to view tutoials provided bby imageminds.",
+      "Built the full-stack website for tour company Key4tours, with a Django backend and CRM.",
     tags: [
       {
         name: "React-JS",
@@ -341,7 +345,7 @@ const projects = [
 
     ],
     image: key4tours,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/sunilimpereal/key4tours-backend",
   },
 ];
 

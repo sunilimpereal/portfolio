@@ -19,7 +19,7 @@ const ServiceCard = ({ index, title, description, icon }) => (
           scale: 1,
           speed: 450,
         }}
-        className='bg-tertiary rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col'
+        className='bg-tertiary rounded-[20px] py-5 px-8 min-h-[280px] flex justify-evenly items-center flex-col'
       >
         <img
           src={icon}
@@ -30,7 +30,7 @@ const ServiceCard = ({ index, title, description, icon }) => (
         <h3 className='text-white text-[20px] font-bold text-center'>
           {title}
         </h3>
-        <h4 className='text-white text-[20px] font-bold text-center'>
+        <h4 className='text-secondary text-[15px] text-center'>
           {description}
         </h4>
       </div>
@@ -50,11 +50,14 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a skilled software developer with experience in Flutter and Python,
-        Java, and expertise in frameworks like Flutter,React, Django, and
-        Dev-Ops. I'm a quick learner and collaborate closely with clients to
-        create efficient, scalable, and user-friendly solutions that solve
-        real-world problems. Let's work together to bring your ideas to life!
+        I build AI systems and ship them into real workflows, end to end. As
+        Technical Lead – AI at Tata MD, I lead a 15-member team building agentic
+        AI for healthcare, from agent architecture and local LLMs to real-time
+        voice AI and the full-stack apps people use. Before AI, I delivered
+        client products end to end for Molex, Mysore Zoo and others. Now I'm
+        focused on forward-deployed engineering: working directly with
+        customers on their hardest problems and shipping AI that works in
+        their environment.
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>
